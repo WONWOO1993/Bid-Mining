@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: g2b-info-system
+Version: 0.1.0
+Summary: Windows desktop app for collecting and exporting G2B bid notices
+Requires-Python: >=3.13
+Requires-Dist: PySide6>=6.8
+Requires-Dist: requests>=2.32
+Requires-Dist: openpyxl>=3.1
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: pyinstaller>=6.11; extra == "dev"

@@ -1,0 +1,52 @@
+{
+  "service_key": "",
+  "default_lookup_days": 7,
+  "business_categories": [
+    "물품",
+    "용역",
+    "공사",
+    "외자"
+  ],
+  "order_notice_types": [],
+  "bid_notice_types": [
+    "입찰공고"
+  ],
+  "table_column_widths": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "keywords": [
+    {
+      "text": "??",
+      "enabled": true,
+      "importance": "important"
+    }
+  ],
+  "demand_institutions": [
+    {
+      "text": "???????",
+      "enabled": true,
+      "importance": "important"
+    }
+  ],
+  "smtp": {
+    "host": "",
+    "port": 587,
+    "use_tls": true,
+    "sender": "",
+    "recipient": "",
+    "username": "",
+    "password": ""
+  }
+}

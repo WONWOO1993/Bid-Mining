@@ -1,0 +1,2 @@
+[console_scripts]
+g2b-info-system = g2b_info_system.app:main
